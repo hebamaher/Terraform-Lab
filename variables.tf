@@ -18,3 +18,7 @@ variable "ami_id" {
 
 variable "db_username" {}
 variable "db_password" {sensitive = true}
+
+variable "sender_email" {}
+
+variable "receiver_email" {}

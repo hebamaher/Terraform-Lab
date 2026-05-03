@@ -14,3 +14,6 @@ key_name = ["mykey", "mykey2"]
 
 db_username = "admin"
 db_password = "Admin123456!"
+
+sender_email   = "hebamaher25@gmail.com"
+receiver_email = "hebamaher25@gmail.com"
